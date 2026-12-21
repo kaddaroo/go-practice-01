@@ -9,3 +9,6 @@
 !.env.example
 .DS_Store
 .vscode/
+# Practice 5 — local JSON data
+/tasks.json
+/tasks.json.bak
